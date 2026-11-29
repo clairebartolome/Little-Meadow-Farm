@@ -1,6 +1,11 @@
 
 import pygame
+
 from settings import *
+
+from src.scenes.main_menu import MainMenu
+from src.scenes.game_scene import GameScene
+from src.scenes.settings_menu import SettingsMenu
 
 
 def main():
@@ -15,113 +20,65 @@ def main():
 
     pygame.display.set_caption(GAME_TITLE)
 
-    # Create game clock
+    # Game clock
     clock = pygame.time.Clock()
 
-    # Create fonts
-    title_font = pygame.font.Font(None, 72)
-    subtitle_font = pygame.font.Font(None, 32)
-    small_font = pygame.font.Font(None, 22)
+    # Initialise game scenes
+    scenes = {
+        "menu": MainMenu(),
+        "settings": SettingsMenu()
+    }
+
+    current_scene = "menu"
 
     running = True
 
     # Main game loop
     while running:
 
+        dt = min(clock.tick(FPS) / 1000, 0.05)
+
         # Handle events
         for event in pygame.event.get():
 
             if event.type == pygame.QUIT:
                 running = False
+                break
 
-            if event.type == pygame.KEYDOWN:
+            next_scene = scenes[
+                current_scene
+            ].handle_event(event)
 
-                if event.key == pygame.K_ESCAPE:
-                    running = False
+            # Exit game
+            if next_scene == "quit":
+                running = False
+                break
 
-        # Draw grass background
-        screen.fill(GRASS)
+            # Start a new game
+            elif next_scene == "game":
 
-        # Draw world tile grid
-        for x in range(0, SCREEN_WIDTH, TILE_SIZE):
+                scenes["game"] = GameScene()
+                current_scene = "game"
 
-            pygame.draw.line(
-                screen,
-                DARK_GRASS,
-                (x, 0),
-                (x, SCREEN_HEIGHT)
-            )
+            # Switch between menus
+            elif next_scene in scenes:
 
-        for y in range(0, SCREEN_HEIGHT, TILE_SIZE):
+                current_scene = next_scene
 
-            pygame.draw.line(
-                screen,
-                DARK_GRASS,
-                (0, y),
-                (SCREEN_WIDTH, y)
-            )
+        if not running:
+            break
 
-        # Draw title
-        title = title_font.render(
-            GAME_TITLE,
-            True,
-            WHITE
-        )
+        # Update gameplay
+        if current_scene == "game":
 
-        screen.blit(
-            title,
-            title.get_rect(
-                center=(SCREEN_WIDTH // 2, 250)
-            )
-        )
+            scenes["game"].update(dt)
 
-        # Draw subtitle
-        subtitle = subtitle_font.render(
-            "Your farming adventure begins here!",
-            True,
-            CREAM
-        )
-
-        screen.blit(
-            subtitle,
-            subtitle.get_rect(
-                center=(SCREEN_WIDTH // 2, 320)
-            )
-        )
-
-        # Draw instructions
-        instructions = small_font.render(
-            "Press ESC to exit",
-            True,
-            WHITE
-        )
-
-        screen.blit(
-            instructions,
-            instructions.get_rect(
-                center=(SCREEN_WIDTH // 2, 380)
-            )
-        )
-
-        # Draw game version
-        version = small_font.render(
-            f"Version {GAME_VERSION}",
-            True,
-            WHITE
-        )
-
-        screen.blit(
-            version,
-            (15, SCREEN_HEIGHT - 30)
-        )
+        # Draw active scene
+        scenes[current_scene].draw(screen)
 
         # Update display
         pygame.display.flip()
 
-        # Limit frame rate
-        clock.tick(FPS)
-
-    # Close Pygame
     pygame.quit()
 
 
