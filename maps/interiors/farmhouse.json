@@ -1,0 +1,11 @@
+{
+    "name": "Farmhouse",
+    "width": 1,
+    "height": 1,
+    "tile_size": 32,
+    "tiles": [
+        [
+            0
+        ]
+    ]
+}

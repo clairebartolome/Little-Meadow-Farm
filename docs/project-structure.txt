@@ -1,0 +1,338 @@
+PythonProject3/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
+│   ├── workflows/
+│   └── pull_request_template.md
+├── assets/
+│   ├── animals/
+│   │   └── .gitkeep
+│   ├── backgrounds/
+│   │   └── .gitkeep
+│   ├── buildings/
+│   │   └── .gitkeep
+│   ├── characters/
+│   │   ├── animations/
+│   │   │   └── .gitkeep
+│   │   ├── portraits/
+│   │   │   └── .gitkeep
+│   │   └── .gitkeep
+│   ├── crops/
+│   │   ├── cabbage/
+│   │   │   └── .gitkeep
+│   │   ├── carrot/
+│   │   │   └── .gitkeep
+│   │   ├── corn/
+│   │   │   └── .gitkeep
+│   │   ├── potato/
+│   │   │   └── .gitkeep
+│   │   ├── pumpkin/
+│   │   │   └── .gitkeep
+│   │   ├── strawberry/
+│   │   │   └── .gitkeep
+│   │   ├── sunflower/
+│   │   │   └── .gitkeep
+│   │   ├── tomato/
+│   │   │   └── .gitkeep
+│   │   ├── wheat/
+│   │   │   └── .gitkeep
+│   │   └── .gitkeep
+│   ├── decorations/
+│   │   ├── fences/
+│   │   │   └── .gitkeep
+│   │   ├── flowers/
+│   │   │   └── .gitkeep
+│   │   ├── furniture/
+│   │   │   └── .gitkeep
+│   │   ├── lamps/
+│   │   │   └── .gitkeep
+│   │   └── paths/
+│   │       └── .gitkeep
+│   ├── effects/
+│   │   └── .gitkeep
+│   ├── fonts/
+│   │   └── .gitkeep
+│   ├── items/
+│   │   ├── animal_products/
+│   │   │   └── .gitkeep
+│   │   ├── fish/
+│   │   │   └── .gitkeep
+│   │   ├── food/
+│   │   │   └── .gitkeep
+│   │   ├── fruits/
+│   │   │   └── .gitkeep
+│   │   ├── gifts/
+│   │   │   └── .gitkeep
+│   │   ├── materials/
+│   │   │   └── .gitkeep
+│   │   ├── minerals/
+│   │   │   └── .gitkeep
+│   │   ├── seeds/
+│   │   │   └── .gitkeep
+│   │   ├── tools/
+│   │   │   └── .gitkeep
+│   │   ├── vegetables/
+│   │   │   └── .gitkeep
+│   │   └── .gitkeep
+│   ├── music/
+│   │   └── .gitkeep
+│   ├── npcs/
+│   │   ├── blacksmith/
+│   │   │   └── .gitkeep
+│   │   ├── carpenter/
+│   │   │   └── .gitkeep
+│   │   ├── doctor/
+│   │   │   └── .gitkeep
+│   │   ├── fisherman/
+│   │   │   └── .gitkeep
+│   │   ├── shopkeeper/
+│   │   │   └── .gitkeep
+│   │   └── villagers/
+│   │       └── .gitkeep
+│   ├── sounds/
+│   │   ├── animals/
+│   │   │   └── .gitkeep
+│   │   └── .gitkeep
+│   ├── tilesets/
+│   │   ├── seasons/
+│   │   │   └── .gitkeep
+│   │   └── .gitkeep
+│   └── ui/
+│       ├── buttons/
+│       │   └── .gitkeep
+│       ├── cursors/
+│       │   └── .gitkeep
+│       ├── dialogue/
+│       │   └── .gitkeep
+│       ├── hearts/
+│       │   └── .gitkeep
+│       ├── icons/
+│       │   └── .gitkeep
+│       ├── inventory/
+│       │   └── .gitkeep
+│       ├── panels/
+│       │   └── .gitkeep
+│       ├── toolbar/
+│       │   └── .gitkeep
+│       └── .gitkeep
+├── data/
+│   ├── .gitkeep
+│   ├── achievements.json
+│   ├── animals.json
+│   ├── buildings.json
+│   ├── cooking.json
+│   ├── crafting.json
+│   ├── crops.json
+│   ├── default_settings.json
+│   ├── dialogue.json
+│   ├── festivals.json
+│   ├── fish.json
+│   ├── items.json
+│   ├── minerals.json
+│   ├── npcs.json
+│   ├── quests.json
+│   ├── recipes.json
+│   ├── relationships.json
+│   ├── seasons.json
+│   ├── shops.json
+│   ├── tools.json
+│   └── weather.json
+├── docs/
+│   ├── screenshots/
+│   ├── .gitkeep
+│   ├── architecture.md
+│   ├── asset-guide.md
+│   ├── contribution-guide.md
+│   ├── controls.md
+│   ├── development-roadmap.md
+│   ├── farming-guide.md
+│   ├── game-design.md
+│   ├── installation.md
+│   ├── player-guide.md
+│   └── testing-guide.md
+├── maps/
+│   ├── interiors/
+│   │   ├── bakery.json
+│   │   ├── barn.json
+│   │   ├── blacksmith.json
+│   │   ├── chicken_coop.json
+│   │   ├── clinic.json
+│   │   ├── farmhouse.json
+│   │   └── general_store.json
+│   ├── mines/
+│   │   ├── floor_01.json
+│   │   ├── floor_02.json
+│   │   └── floor_03.json
+│   ├── .gitkeep
+│   ├── beach.json
+│   ├── farm.json
+│   ├── forest.json
+│   ├── mountains.json
+│   └── village.json
+├── saves/
+│   ├── backups/
+│   └── .gitkeep
+├── scripts/
+│   ├── build_game.py
+│   ├── generate_crops.py
+│   ├── generate_items.py
+│   ├── generate_maps.py
+│   ├── generate_village.py
+│   ├── run_tests.py
+│   ├── validate_assets.py
+│   └── validate_data.py
+├── src/
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── asset_manager.py
+│   │   ├── audio_manager.py
+│   │   ├── config_manager.py
+│   │   ├── event_manager.py
+│   │   ├── game.py
+│   │   ├── input_manager.py
+│   │   └── scene_manager.py
+│   ├── entities/
+│   │   ├── .gitkeep
+│   │   ├── __init__.py
+│   │   ├── animal.py
+│   │   ├── building.py
+│   │   ├── crop.py
+│   │   ├── entity.py
+│   │   ├── fish.py
+│   │   ├── item.py
+│   │   ├── npc.py
+│   │   ├── particle.py
+│   │   ├── player.py
+│   │   ├── rock.py
+│   │   ├── tool.py
+│   │   └── tree.py
+│   ├── scenes/
+│   │   ├── .gitkeep
+│   │   ├── __init__.py
+│   │   ├── base_scene.py
+│   │   ├── character_creation.py
+│   │   ├── cooking_scene.py
+│   │   ├── crafting_scene.py
+│   │   ├── credits_scene.py
+│   │   ├── fishing_scene.py
+│   │   ├── game_scene.py
+│   │   ├── load_menu.py
+│   │   ├── loading_scene.py
+│   │   ├── main_menu.py
+│   │   ├── mining_scene.py
+│   │   ├── pause_menu.py
+│   │   ├── save_menu.py
+│   │   ├── settings_menu.py
+│   │   └── shop_scene.py
+│   ├── systems/
+│   │   ├── .gitkeep
+│   │   ├── __init__.py
+│   │   ├── achievement_system.py
+│   │   ├── animal_system.py
+│   │   ├── building_system.py
+│   │   ├── calendar.py
+│   │   ├── camera.py
+│   │   ├── collision.py
+│   │   ├── cooking_system.py
+│   │   ├── crafting_system.py
+│   │   ├── crop_system.py
+│   │   ├── dialogue_system.py
+│   │   ├── economy.py
+│   │   ├── energy_system.py
+│   │   ├── farming.py
+│   │   ├── festival_system.py
+│   │   ├── fishing_system.py
+│   │   ├── inventory.py
+│   │   ├── item_system.py
+│   │   ├── lighting.py
+│   │   ├── mining_system.py
+│   │   ├── npc_system.py
+│   │   ├── particle_system.py
+│   │   ├── quest_system.py
+│   │   ├── relationship_system.py
+│   │   ├── save_system.py
+│   │   ├── season_system.py
+│   │   ├── shop_system.py
+│   │   ├── sleep_system.py
+│   │   ├── tile_map.py
+│   │   ├── time_system.py
+│   │   ├── tools.py
+│   │   ├── weather_system.py
+│   │   └── world_system.py
+│   ├── ui/
+│   │   ├── .gitkeep
+│   │   ├── __init__.py
+│   │   ├── achievement_menu.py
+│   │   ├── button.py
+│   │   ├── calendar_menu.py
+│   │   ├── cooking_menu.py
+│   │   ├── crafting_menu.py
+│   │   ├── dialogue_box.py
+│   │   ├── drag_and_drop.py
+│   │   ├── hud.py
+│   │   ├── inventory_menu.py
+│   │   ├── inventory_slot.py
+│   │   ├── notification.py
+│   │   ├── progress_bar.py
+│   │   ├── quest_menu.py
+│   │   ├── relationship_menu.py
+│   │   ├── shop_menu.py
+│   │   ├── slider.py
+│   │   ├── text_input.py
+│   │   ├── toolbar.py
+│   │   ├── tooltip.py
+│   │   └── transition.py
+│   ├── utils/
+│   │   ├── .gitkeep
+│   │   ├── __init__.py
+│   │   ├── animation.py
+│   │   ├── constants.py
+│   │   ├── debug.py
+│   │   ├── helpers.py
+│   │   ├── json_loader.py
+│   │   ├── logger.py
+│   │   ├── math_utils.py
+│   │   ├── pathfinding.py
+│   │   └── sprite_sheet.py
+│   └── __init__.py
+├── tests/
+│   ├── .gitkeep
+│   ├── __init__.py
+│   ├── test_animals.py
+│   ├── test_animation.py
+│   ├── test_audio.py
+│   ├── test_calendar.py
+│   ├── test_collision_camera.py
+│   ├── test_cooking.py
+│   ├── test_crafting.py
+│   ├── test_crops.py
+│   ├── test_dialogue.py
+│   ├── test_economy.py
+│   ├── test_energy.py
+│   ├── test_farming.py
+│   ├── test_fishing.py
+│   ├── test_integration.py
+│   ├── test_inventory.py
+│   ├── test_items.py
+│   ├── test_mining.py
+│   ├── test_npcs.py
+│   ├── test_quests.py
+│   ├── test_relationships.py
+│   ├── test_save_system.py
+│   ├── test_seasons.py
+│   ├── test_shops.py
+│   ├── test_tile_map.py
+│   ├── test_time.py
+│   └── test_weather.py
+├── .gitattributes
+├── .gitignore
+├── CHANGELOG.md
+├── CREDITS.md
+├── main.py
+├── pyproject.toml
+├── README.md
+├── requirements-dev.txt
+├── requirements.txt
+├── settings.py
+└── setup_project.py
